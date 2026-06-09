@@ -1,0 +1,19 @@
+[project]
+name = "salesforge-ai"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sqlalchemy",
+    "pydantic",
+    "pydantic-settings",
+    "python-multipart",
+    "alembic",
+    "openai",
+    # "psycopg2-binary",  # Uncomment for PostgreSQL support
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
